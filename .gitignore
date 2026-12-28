@@ -1,0 +1,5 @@
+build/
+out/
+shots/
+typhoon_ready_error.log
+.idea/workspace.xml

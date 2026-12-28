@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2096" height="1110" viewBox="0 0 2096 1110" font-family="Segoe UI, Arial, sans-serif" fill="#1F1F1F"><rect width="2096" height="1110" fill="white"/>
+<polyline points="1145.9,133.9 1420.0,112.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="1120.0,136.0 1133.6,142.9 1145.9,133.9 1132.3,127.0" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="1780.0,92.0 1880.0,76.0" fill="none" stroke="#3A3A3A" stroke-width="2" stroke-dasharray="9,7"/>
+<polyline points="1865.1,71.3 1880.0,76.0 1867.3,85.1" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<rect x="1793.8" y="63.0" width="72.39999999999999" height="20" fill="white"/>
+<text x="1830.0" y="78.0" font-size="16" fill="#444" text-anchor="middle">creates</text>
+<polyline points="1806.0,210.0 1880.0,210.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="1780.0,210.0 1793.0,218.0 1806.0,210.0 1793.0,202.0" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="2"/>
+<text x="1860" y="200" font-size="16" fill="#444">*</text>
+<polyline points="594.4,280.3 238.0,340.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="620.0,276.0 605.9,270.3 594.4,280.3 608.5,286.0" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="747.8,333.0 675.0,470.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="760.0,310.0 746.8,317.7 747.8,333.0 761.0,325.2" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="928.2,334.7 973.0,470.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="920.0,310.0 916.5,324.9 928.2,334.7 931.7,319.8" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="1129.7,327.0 1296.0,470.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="1110.0,310.0 1114.6,324.5 1129.7,327.0 1125.1,312.4" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="620.0,96.0 540.0,80.0" fill="none" stroke="#3A3A3A" stroke-width="2" stroke-dasharray="9,7"/>
+<polyline points="552.4,89.6 540.0,80.0 555.1,75.9" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<rect x="557.6" y="65.0" width="44.8" height="20" fill="white"/>
+<text x="580.0" y="80.0" font-size="16" fill="#444" text-anchor="middle">uses</text>
+<polyline points="332.0,70.0 330.0,70.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="306.0,70.0 319.0,78.0 332.0,70.0 319.0,62.0" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="2"/>
+<text x="308" y="62" font-size="16" fill="#444">*</text>
+<polyline points="132.0,440.0 115.0,540.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="124.2,527.4 115.0,540.0 110.4,525.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="172.0,440.0 350.0,540.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="341.2,527.0 350.0,540.0 334.4,539.2" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="659.3,635.4 647.0,690.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="665.0,610.0 654.3,620.9 659.3,635.4 670.0,624.4" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="2"/>
+<text x="680" y="660" font-size="16" fill="#444">1..*</text>
+<polyline points="954.6,706.6 926.0,790.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="963.0,682.0 951.2,691.7 954.6,706.6 966.4,696.9" fill="white" stroke="#3A3A3A" stroke-width="2"/>
+<text x="974" y="732" font-size="16" fill="#444">*</text>
+<polyline points="1124.0,652.0 1212.0,780.0" fill="none" stroke="#3A3A3A" stroke-width="2" stroke-dasharray="9,7"/>
+<polyline points="1209.8,764.5 1212.0,780.0 1198.3,772.4" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<rect x="1084.8000000000002" y="679.4" width="63.199999999999996" height="20" fill="white"/>
+<text x="1116.4" y="694.4" font-size="16" fill="#444" text-anchor="middle">throws</text>
+<polyline points="1293.0,780.0 1295.3,726.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="1296.0,708.0 1285.3,725.6 1305.2,726.4" fill="white" stroke="#3A3A3A" stroke-width="2"/>
+<line x1="1091.0" y1="905" x2="1473.0" y2="905" stroke="#3A3A3A" stroke-width="2"/>
+<line x1="1091.0" y1="940" x2="1091.0" y2="905" stroke="#3A3A3A" stroke-width="2"/>
+<line x1="1287.0" y1="940" x2="1287.0" y2="905" stroke="#3A3A3A" stroke-width="2"/>
+<line x1="1473.0" y1="940" x2="1473.0" y2="905" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="1273.0,905.0 1273.0,842.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="1273.0,824.0 1263.0,842.0 1283.0,842.0" fill="white" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="1472.4,602.2 1520.0,640.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="1452.0,586.0 1457.2,600.3 1472.4,602.2 1467.2,587.8" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="2"/>
+<text x="1494" y="624" font-size="16" fill="#444">*</text>
+<polyline points="1710.0,610.0 1715.0,550.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="1706.9,563.4 1715.0,550.0 1720.8,564.5" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polyline points="1593.7,868.1 1638.0,940.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="1580.0,846.0 1580.0,861.3 1593.7,868.1 1593.6,852.9" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="2"/>
+<text x="1560" y="890" font-size="16" fill="#444">*</text>
+<polyline points="1769.8,862.9 1860.0,940.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="1750.0,846.0 1754.7,860.5 1769.8,862.9 1765.1,848.4" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="2"/>
+<text x="1734" y="896" font-size="16" fill="#444">0..4</text>
+<polyline points="1846.0,730.0 1880.0,730.0" fill="none" stroke="#3A3A3A" stroke-width="2"/>
+<polygon points="1820.0,730.0 1833.0,738.0 1846.0,730.0 1833.0,722.0" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="2"/>
+<text x="1834" y="716" font-size="16" fill="#444">0..5</text>
+<rect x="26" y="26" width="280" height="128" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="27" y="27" width="278" height="67" fill="#FDF6DA"/>
+<text x="166.0" y="54" font-size="17" text-anchor="middle">«data»</text>
+<text x="166.0" y="80" font-size="20" font-weight="700" text-anchor="middle">Content</text>
+<line x1="26" y1="94" x2="306" y2="94" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="27" y="95" width="278" height="58" fill="#FDF6DA"/>
+<text x="42" y="119" font-size="17">+ SPOTS: Map&lt;String, Spot&gt;</text>
+<text x="42" y="143" font-size="17">+ events(): List&lt;Event&gt;</text>
+<rect x="330" y="26" width="210" height="128" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="331" y="27" width="208" height="67" fill="#FDF6DA"/>
+<text x="435.0" y="54" font-size="17" text-anchor="middle">«record»</text>
+<text x="435.0" y="80" font-size="20" font-weight="700" text-anchor="middle">Spot</text>
+<line x1="330" y1="94" x2="540" y2="94" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="331" y="95" width="208" height="58" fill="#FDF6DA"/>
+<text x="346" y="119" font-size="17">id, label, hazardous</text>
+<text x="346" y="143" font-size="17">look, info</text>
+<rect x="620" y="26" width="500" height="284" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="621" y="27" width="498" height="43" fill="#E8F3EE"/>
+<text x="870.0" y="55" font-size="20" font-weight="700" text-anchor="middle">GameState</text>
+<line x1="620" y1="70" x2="1120" y2="70" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="621" y="71" width="498" height="106" fill="#E8F3EE"/>
+<text x="636" y="95" font-size="17">- stats: Map&lt;String, Integer&gt;</text>
+<text x="636" y="119" font-size="17">- flags: Set&lt;String&gt;</text>
+<text x="636" y="143" font-size="17">- tasksDone: Set&lt;String&gt;</text>
+<text x="636" y="167" font-size="17">- hoursLeft: int</text>
+<line x1="620" y1="178" x2="1120" y2="178" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="621" y="179" width="498" height="130" fill="#E8F3EE"/>
+<text x="636" y="203" font-size="17">+ choose(stage, event, choice): Outcome</text>
+<text x="636" y="227" font-size="17">+ chooseRanking(stage, event, order): RankOutcome</text>
+<text x="636" y="251" font-size="17">+ recordSpot(spot, saidHazardous): String</text>
+<text x="636" y="275" font-size="17">+ toggleTask(id): boolean</text>
+<text x="636" y="299" font-size="17">+ gameOverReason(): String</text>
+<rect x="1420" y="26" width="360" height="212" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1421" y="27" width="358" height="43" fill="#FFFFFF"/>
+<text x="1600.0" y="55" font-size="20" font-weight="700" text-anchor="middle">ScoreKeeper</text>
+<line x1="1420" y1="70" x2="1780" y2="70" stroke="#2F7D5B" stroke-width="2"/>
+<text x="1436" y="95" font-size="17">- decisions: List&lt;Decision&gt;</text>
+<line x1="1420" y1="106" x2="1780" y2="106" stroke="#2F7D5B" stroke-width="2"/>
+<text x="1436" y="131" font-size="17">+ record(stage, id, quality): int</text>
+<text x="1436" y="155" font-size="17">+ recordPercent(stage, id, pct): void</text>
+<text x="1436" y="179" font-size="17">+ evaluationPercent(): int</text>
+<text x="1436" y="203" font-size="17">+ groups(): List&lt;Group&gt;</text>
+<text x="1436" y="227" font-size="17">+ compute(state): ScoreCard</text>
+<rect x="1880" y="26" width="190" height="104" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1881" y="27" width="188" height="67" fill="#FDF6DA"/>
+<text x="1975.0" y="54" font-size="17" text-anchor="middle">«record»</text>
+<text x="1975.0" y="80" font-size="20" font-weight="700" text-anchor="middle">ScoreCard</text>
+<line x1="1880" y1="94" x2="2070" y2="94" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1881" y="95" width="188" height="34" fill="#FDF6DA"/>
+<text x="1896" y="119" font-size="17">total, grade, survived</text>
+<rect x="1880" y="160" width="190" height="128" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1881" y="161" width="188" height="67" fill="#FDF6DA"/>
+<text x="1975.0" y="188" font-size="17" text-anchor="middle">«record»</text>
+<text x="1975.0" y="214" font-size="20" font-weight="700" text-anchor="middle">Decision</text>
+<line x1="1880" y1="228" x2="2070" y2="228" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1881" y="229" width="188" height="58" fill="#FDF6DA"/>
+<text x="1896" y="253" font-size="17">stage, eventId</text>
+<text x="1896" y="277" font-size="17">quality, percent</text>
+<rect x="26" y="300" width="212" height="140" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="27" y="301" width="210" height="43" fill="#FFFFFF"/>
+<text x="132.0" y="329" font-size="20" font-weight="700" text-anchor="middle">Typhoon</text>
+<line x1="26" y1="344" x2="238" y2="344" stroke="#2F7D5B" stroke-width="2"/>
+<text x="42" y="369" font-size="17">- name: String</text>
+<line x1="26" y1="380" x2="238" y2="380" stroke="#2F7D5B" stroke-width="2"/>
+<text x="42" y="405" font-size="17">+ rainfallAt(p): String</text>
+<text x="42" y="429" font-size="17">+ intensityAt(p): double</text>
+<rect x="26" y="540" width="218" height="128" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="27" y="541" width="216" height="67" fill="#FDF6DA"/>
+<text x="135.0" y="568" font-size="17" text-anchor="middle">«record»</text>
+<text x="135.0" y="594" font-size="20" font-weight="700" text-anchor="middle">WindSignal</text>
+<line x1="26" y1="608" x2="244" y2="608" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="27" y="609" width="216" height="58" fill="#FDF6DA"/>
+<text x="42" y="633" font-size="17">level, windMin, windMax</text>
+<text x="42" y="657" font-size="17">category, prepHours</text>
+<rect x="290" y="540" width="200" height="128" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="291" y="541" width="198" height="67" fill="#FDF6DA"/>
+<text x="390.0" y="568" font-size="17" text-anchor="middle">«record»</text>
+<text x="390.0" y="594" font-size="20" font-weight="700" text-anchor="middle">Location</text>
+<line x1="290" y1="608" x2="490" y2="608" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="291" y="609" width="198" height="58" fill="#FDF6DA"/>
+<text x="306" y="633" font-size="17">id, name, hazard</text>
+<text x="306" y="657" font-size="17">relevantTasks, hazards</text>
+<rect x="556" y="470" width="238" height="140" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="557" y="471" width="236" height="43" fill="#FFFFFF"/>
+<text x="675.0" y="499" font-size="20" font-weight="700" text-anchor="middle">Household</text>
+<line x1="556" y1="514" x2="794" y2="514" stroke="#2F7D5B" stroke-width="2"/>
+<text x="572" y="539" font-size="17">- members: List&lt;Member&gt;</text>
+<line x1="556" y1="550" x2="794" y2="550" stroke="#2F7D5B" stroke-width="2"/>
+<text x="572" y="575" font-size="17">+ needs(): Set&lt;String&gt;</text>
+<text x="572" y="599" font-size="17">+ averageHealth(): double</text>
+<rect x="556" y="690" width="202" height="140" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="557" y="691" width="200" height="43" fill="#FFFFFF"/>
+<text x="657.0" y="719" font-size="20" font-weight="700" text-anchor="middle">Member</text>
+<line x1="556" y1="734" x2="758" y2="734" stroke="#2F7D5B" stroke-width="2"/>
+<text x="572" y="759" font-size="17">- name, role: String</text>
+<text x="572" y="783" font-size="17">- health: int</text>
+<line x1="556" y1="794" x2="758" y2="794" stroke="#2F7D5B" stroke-width="2"/>
+<text x="572" y="819" font-size="17">+ changeHealth(n): int</text>
+<rect x="862" y="470" width="262" height="212" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="863" y="471" width="260" height="43" fill="#FFFFFF"/>
+<text x="993.0" y="499" font-size="20" font-weight="700" text-anchor="middle">Inventory</text>
+<line x1="862" y1="514" x2="1124" y2="514" stroke="#2F7D5B" stroke-width="2"/>
+<text x="878" y="539" font-size="17">- budget: int</text>
+<text x="878" y="563" font-size="17">- items: Map&lt;String, Integer&gt;</text>
+<text x="878" y="587" font-size="17">- gobag: Set&lt;String&gt;</text>
+<line x1="862" y1="598" x2="1124" y2="598" stroke="#2F7D5B" stroke-width="2"/>
+<text x="878" y="623" font-size="17">+ buy(id): Item</text>
+<text x="878" y="647" font-size="17">+ refund(id): Item</text>
+<text x="878" y="671" font-size="17">+ pack(id): void</text>
+<rect x="862" y="790" width="168" height="128" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="863" y="791" width="166" height="67" fill="#FDF6DA"/>
+<text x="946.0" y="818" font-size="17" text-anchor="middle">«record»</text>
+<text x="946.0" y="844" font-size="20" font-weight="700" text-anchor="middle">Item</text>
+<line x1="862" y1="858" x2="1030" y2="858" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="863" y="859" width="166" height="58" fill="#FDF6DA"/>
+<text x="878" y="883" font-size="17">id, name, price</text>
+<text x="878" y="907" font-size="17">gobag, need, kind</text>
+<rect x="1190" y="470" width="292" height="116" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1191" y="471" width="290" height="43" fill="#FFFFFF"/>
+<text x="1336.0" y="499" font-size="20" font-weight="700" text-anchor="middle">EventLibrary</text>
+<line x1="1190" y1="514" x2="1482" y2="514" stroke="#2F7D5B" stroke-width="2"/>
+<text x="1206" y="539" font-size="17">- events: List&lt;Event&gt;</text>
+<line x1="1190" y1="550" x2="1482" y2="550" stroke="#2F7D5B" stroke-width="2"/>
+<text x="1206" y="575" font-size="17">+ nextEvent(stage, state, ...): Event</text>
+<rect x="1190" y="640" width="192" height="68" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1191" y="641" width="190" height="67" fill="#F0F0F0"/>
+<text x="1286.0" y="668" font-size="17" text-anchor="middle">«Java»</text>
+<text x="1286.0" y="694" font-size="20" font-weight="700" text-anchor="middle">RuntimeException</text>
+<rect x="1172" y="780" width="202" height="44" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1173" y="781" width="200" height="43" fill="#FFFFFF"/>
+<text x="1273.0" y="809" font-size="20" font-weight="700" text-anchor="middle">InventoryException</text>
+<rect x="1000" y="940" width="182" height="44" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1001" y="941" width="180" height="43" fill="#FFFFFF"/>
+<text x="1091.0" y="969" font-size="20" font-weight="700" text-anchor="middle">InsufficientFunds</text>
+<rect x="1204" y="940" width="166" height="44" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1205" y="941" width="164" height="43" fill="#FFFFFF"/>
+<text x="1287.0" y="969" font-size="20" font-weight="700" text-anchor="middle">ItemNotOwned</text>
+<rect x="1392" y="940" width="162" height="44" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1393" y="941" width="160" height="43" fill="#FFFFFF"/>
+<text x="1473.0" y="969" font-size="20" font-weight="700" text-anchor="middle">NotGoBagItem</text>
+<rect x="1640" y="470" width="210" height="80" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1641" y="471" width="208" height="43" fill="#FFFFFF"/>
+<text x="1745.0" y="499" font-size="20" font-weight="700" text-anchor="middle">Conditions</text>
+<line x1="1640" y1="514" x2="1850" y2="514" stroke="#2F7D5B" stroke-width="2"/>
+<text x="1656" y="539" font-size="17">+ check(state): boolean</text>
+<rect x="1520" y="610" width="300" height="236" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1521" y="611" width="298" height="43" fill="#FFFFFF"/>
+<text x="1670.0" y="639" font-size="20" font-weight="700" text-anchor="middle">Event</text>
+<line x1="1520" y1="654" x2="1820" y2="654" stroke="#2F7D5B" stroke-width="2"/>
+<text x="1536" y="679" font-size="17">- id, stage, title: String</text>
+<text x="1536" y="703" font-size="17">- kind: String</text>
+<text x="1536" y="727" font-size="17">- rankItems: List&lt;RankItem&gt;</text>
+<line x1="1520" y1="738" x2="1820" y2="738" stroke="#2F7D5B" stroke-width="2"/>
+<text x="1536" y="763" font-size="17">+ choice(c): Event</text>
+<text x="1536" y="787" font-size="17">+ when(c): Event</text>
+<text x="1536" y="811" font-size="17">+ rankItem(text, why): Event</text>
+<text x="1536" y="835" font-size="17">+ rankAccuracy(order): double</text>
+<rect x="1880" y="680" width="180" height="104" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1881" y="681" width="178" height="67" fill="#FDF6DA"/>
+<text x="1970.0" y="708" font-size="17" text-anchor="middle">«record»</text>
+<text x="1970.0" y="734" font-size="20" font-weight="700" text-anchor="middle">RankItem</text>
+<line x1="1880" y1="748" x2="2060" y2="748" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1881" y="749" width="178" height="34" fill="#FDF6DA"/>
+<text x="1896" y="773" font-size="17">text, why</text>
+<rect x="1580" y="940" width="96" height="44" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1581" y="941" width="94" height="43" fill="#FFFFFF"/>
+<text x="1628.0" y="969" font-size="20" font-weight="700" text-anchor="middle">Variant</text>
+<rect x="1720" y="940" width="280" height="140" fill="white" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1721" y="941" width="278" height="43" fill="#FFFFFF"/>
+<text x="1860.0" y="969" font-size="20" font-weight="700" text-anchor="middle">Choice</text>
+<line x1="1720" y1="984" x2="2000" y2="984" stroke="#2F7D5B" stroke-width="2"/>
+<text x="1736" y="1009" font-size="17">- quality: good | ok | bad</text>
+<text x="1736" y="1033" font-size="17">- effects: Map&lt;String, Double&gt;</text>
+<line x1="1720" y1="1044" x2="2000" y2="1044" stroke="#2F7D5B" stroke-width="2"/>
+<text x="1736" y="1069" font-size="17">+ availability(state)</text>
+</svg>
